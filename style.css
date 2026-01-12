@@ -1,0 +1,65 @@
+body {  
+  margin: 0;  
+  height: 100vh;  
+  background-color: black;  
+  background-image:  
+    radial-gradient(circle at 50% 50%, #FFFFFF 2px, rgba(248,255,128,.5) 4px, transparent 40px),  
+    radial-gradient(circle at 50% 50%, #FFFFFF 1px, rgba(255,186,170,.4) 3px, transparent 30px),  
+    radial-gradient(ellipse at 50% 50%, rgba(255,255,255,.9) 1px, rgba(251,255,186,.3) 2px, transparent 40px),  
+    radial-gradient(ellipse at 50% 50%, rgba(255,255,255,.4) 1px, rgba(253,255,219,.2) 1px, transparent 30px);  
+  background-size: 550px 550px, 350px 350px, 250px 270px, 220px 200px;  
+  background-position: 0 0, 30px 60px, 130px 270px, 70px 150px;  
+  animation: movement 20s linear infinite;  
+}  
+
+@keyframes movement {  
+  0% {  
+    background-position: 0 0, 30px 60px, 130px 270px, 70px 150px;  
+  }  
+  100% {  
+    background-position: -200px -100px, -150px 20px, -100px 150px, -50px 50px;  
+  }  
+} 
+
+ button{
+    padding: 50px;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100vh;
+}
+.heading{
+    transform: translateY(-120px);
+    color: yellow;
+    font-family: papyrus;
+}
+.buttonElement{
+    background-color:#83C5BE;
+    color: orange;
+    margin: 5px;
+    
+}
+.clicked{
+   padding: 40px;
+  background-color: #006d77;
+  color: #edf6f9;
+  font-size: 30px;
+  
+  
+    
+}
+.winnerDisplay{
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(20px);
+    font-size: 25px;
+}
+.heading{
+    font-size: 40px;
+    transform: translateY(10px);
+}
